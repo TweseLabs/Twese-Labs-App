@@ -1,0 +1,4 @@
+#!/bin/sh
+
+# Twese-Labs-App: hooks run from the repository root; the Android project is in android/.
+cd android && ./gradlew lintQaDebug assembleQaDebugUnitTest assembleQaDebugAndroidTest

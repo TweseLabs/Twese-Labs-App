@@ -534,9 +534,11 @@ val gitExecutableHooks: Task = tasks.create("gitExecutableHooks") {
   }
 }
 
+// Twese-Labs-App: this Gradle project lives in android/ of the repository, so the hooks go into the
+// repository's .git (one level up), not into android/.git.
 val installGitHooks = tasks.create<Copy>("installGitHooks") {
   from(File("${rootProject.rootDir}/quality", "pre-push"))
-  into(File(rootProject.rootDir, ".git/hooks"))
+  into(File(rootProject.rootDir.parentFile, ".git/hooks"))
 }
 
 tasks.named("preBuild") {
