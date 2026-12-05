@@ -6,7 +6,7 @@ needed and signed off by qualified Burundi clinicians, aligned with national gui
 la Santé Publique et de la Lutte contre le Sida) and WHO guidance, before use with real people.
 
 Where the values live (one place, versioned):
-- `app/src/main/assets/burundi/screening_protocol.json` — loaded at runtime (`ScreeningProtocolSource`).
+- `android/app/src/main/assets/burundi/screening_protocol.json` — loaded at runtime (`ScreeningProtocolSource`).
 - `ScreeningProtocol.DRAFT_UNAPPROVED` — in-code fallback; `ScreeningProtocolAssetTest` fails if the two diverge.
 - Every `ScreeningEpisode` stores `decision_rule_version` and `decision_rule_approved`, so records made
   under the draft can be identified and re-reviewed later.

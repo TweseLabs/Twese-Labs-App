@@ -8,7 +8,7 @@ import com.squareup.moshi.JsonClass
  *
  * NOTHING in this file is a clinically approved Burundi protocol. The values in
  * [ScreeningProtocol.DRAFT_UNAPPROVED] exist only so the software can be built and tested; they
- * are listed for review in docs/burundi/clinical-rules-to-approve.md and MUST be replaced by a
+ * are listed for review in docs/clinical-rules-to-approve.md and MUST be replaced by a
  * protocol signed off by qualified Burundi clinicians before any pilot.
  *
  * While [approved] is false the UI shows a persistent "draft protocol" banner.
@@ -111,7 +111,7 @@ data class ScreeningProtocol(
 
 /**
  * Structured symptom checklist. Codes are stable API values; labels are localised resources.
- * The clinical list itself requires approval (docs/burundi/clinical-rules-to-approve.md).
+ * The clinical list itself requires approval (docs/clinical-rules-to-approve.md).
  */
 enum class DangerSign(val code: String) {
   SEVERE_HEADACHE("severe_headache"),

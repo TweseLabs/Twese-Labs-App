@@ -1,10 +1,10 @@
 # API contract — Burundi CHW sync, version 1
 
 Status: **implemented on both sides and tested end to end against a local server** (synthetic data).
-Server: `burundi-chw-server/` in TweseLabs/Twese-Website (see its `BURUNDI.md`). Client: `app/src/main/java/org/simple/clinic/chw/sync/`.
+Server: `server/` (see its `BURUNDI.md`). Client: `android/app/src/main/java/org/simple/clinic/chw/sync/`.
 The client calls these endpoints when `Feature.BurundiChwServerSync` is on (Gradle property
 `burundiChwServerSync`, default `true` in this fork). Live test: `ChwReferralServerSyncE2ETest`.
-Round-trip JSON tests: `app/src/test/java/org/simple/clinic/chw/sync/ChwPayloadTest.kt`.
+Round-trip JSON tests: `android/app/src/test/java/org/simple/clinic/chw/sync/ChwPayloadTest.kt`.
 
 Existing upstream endpoints and payloads are **unchanged**.
 

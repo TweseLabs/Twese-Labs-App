@@ -1,8 +1,8 @@
 # Kirundi translation workflow
 
-- Source of truth: `app/src/main/res/values/strings_burundi_chw.xml` (English).
+- Source of truth: `android/app/src/main/res/values/strings_burundi_chw.xml` (English).
 - Review sheet: `kirundi-review.csv` (one row per string; `needs_clinical_review=yes` for medical wording).
-- Target file: `app/src/main/res/values-rn-rBI/strings_burundi_chw.xml` — intentionally empty today, so
+- Target file: `android/app/src/main/res/values-rn-rBI/strings_burundi_chw.xml` — intentionally empty today, so
   the app falls back to English for every CHW string.
 - Process: professional Kirundi translator → Burundi clinician review of every `needs_clinical_review`
   row → back-translation spot check → add to `values-rn-rBI` → screenshot review on device.

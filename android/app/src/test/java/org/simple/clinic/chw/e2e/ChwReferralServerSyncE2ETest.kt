@@ -63,7 +63,7 @@ import java.util.UUID
 
 /**
  * End-to-end: the app's real Room database, ChwSync and Retrofit API talking HTTP to a real
- * running Burundi simple-server (burundi-chw-server/ in TweseLabs/Twese-Website) seeded with SYNTHETIC data by
+ * running Burundi simple-server (server/ in this repository) seeded with SYNTHETIC data by
  * script/burundi_e2e_seed.rb. Two simulated phones: a CHW's and a clinician's.
  *
  * Skipped unless a server is supplied:

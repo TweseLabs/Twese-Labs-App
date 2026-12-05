@@ -172,7 +172,7 @@ Rails.application.routes.draw do
         post "/lookup", to: "patients#lookup"
       end
 
-      # Burundi CHW programme API, version 1 (docs: docs/burundi/ in TweseLabs/Twese-Labs-App).
+      # Burundi CHW programme API, version 1 (docs: docs/ at the repository root).
       namespace :burundi do
         get "me", to: "me#show"
         {

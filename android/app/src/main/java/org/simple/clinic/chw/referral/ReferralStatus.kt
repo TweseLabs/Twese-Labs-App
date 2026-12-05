@@ -41,7 +41,7 @@ sealed interface TransitionResult {
 
 /**
  * Referral lifecycle. Mirrors the server's authoritative state machine
- * (docs/burundi/server-implementation.md §Referral state machine).
+ * (docs/server-implementation.md §Referral state machine).
  */
 object ReferralStateMachine {
 

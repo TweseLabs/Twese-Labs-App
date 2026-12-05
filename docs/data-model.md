@@ -1,8 +1,8 @@
 # Data model — Burundi CHW module (Room schema v124)
 
-`Migration_124` (`app/src/main/java/org/simple/clinic/storage/migrations/Migration_124.kt`) is
+`Migration_124` (`android/app/src/main/java/org/simple/clinic/storage/migrations/Migration_124.kt`) is
 **purely additive**: seven new tables, no change to the 33 upstream tables (verified by diffing
-`app/schemas/.../123.json` and `124.json`: all pre-existing entities identical). The migration SQL
+`android/app/schemas/.../123.json` and `124.json`: all pre-existing entities identical). The migration SQL
 was checked against Room's exported schema (columns, affinity, nullability, primary key, indices)
 with an SQLite script; `Migration124AndroidTest` covers it on-device (needs an emulator to run).
 

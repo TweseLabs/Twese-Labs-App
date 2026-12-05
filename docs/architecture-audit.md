@@ -10,7 +10,7 @@ the server source was not part of this assignment.
 
 | Item | Verified value |
 |---|---|
-| Room DB | `AppDatabase` version **123** (`app/src/main/java/org/simple/clinic/AppDatabase.kt`), `exportSchema = true`, schemas in `app/schemas/` |
+| Room DB | `AppDatabase` version **123** (`android/app/src/main/java/org/simple/clinic/AppDatabase.kt`), `exportSchema = true`, schemas in `android/app/schemas/` |
 | Java | `.java-version` = 17.0; Gradle toolchain requires a JDK 17 (JDK 21 runs Gradle) |
 | Gradle / AGP / Kotlin | Gradle 9.7.1 wrapper, AGP 9.4.0, Kotlin 2.4.20, KSP 2.3.12 |
 | SDK | compileSdk 37 / targetSdk 37 / minSdk 26 (root `build.gradle.kts`) — installed `platforms;android-37.0`, `build-tools;37.0.0` |

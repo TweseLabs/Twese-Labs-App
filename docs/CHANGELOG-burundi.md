@@ -5,7 +5,7 @@
 Not production ready. Synthetic data only. The CHW sync server is implemented and tested locally; it is not deployed anywhere.
 
 ### Added (2026-12-04: server + live sync)
-- `burundi-chw-server/`: simple-server fork with the Burundi CHW API v1 (8 tables, role column,
+- `server/`: simple-server fork with the Burundi CHW API v1 (8 tables, role column,
   controllers, server-side referral state machine with status history, assignment confirmation,
   CHW scoping, prescription guard), 28 request specs, synthetic E2E seed script, `BURUNDI.md`.
 - App: `GET v4/burundi/me` role fetch in `ChwSync`; `BurundiChwServerSync` now a per-build Gradle
@@ -13,7 +13,7 @@ Not production ready. Synthetic data only. The CHW sync server is implemented an
   `ChwReferralServerSyncE2ETest` (live server, two simulated phones).
 
 ### Added
-- CHW module (`app/src/main/java/org/simple/clinic/chw/`): roles/permissions, configurable
+- CHW module (`android/app/src/main/java/org/simple/clinic/chw/`): roles/permissions, configurable
   screening protocol (unapproved draft), triage classifier, screening/follow-up planners, referral
   state machine, work queue, follow-up status classifier, sync engine + versioned payloads.
 - Room schema **v124** (`Migration_124`, additive): `CommunityArea`, `ChwAssignment`,

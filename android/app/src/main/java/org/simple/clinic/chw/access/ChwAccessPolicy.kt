@@ -19,7 +19,7 @@ import java.util.UUID
 
 /**
  * Pure, side-effect free permission table. The same table is specified for the server in
- * docs/burundi/server-implementation.md so that both sides agree; the server is authoritative.
+ * docs/server-implementation.md so that both sides agree; the server is authoritative.
  */
 object ChwAccessPolicy {
 

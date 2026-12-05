@@ -7,7 +7,7 @@ import org.simple.clinic.chw.screening.SpecialPopulation
 
 /**
  * Enums used by the CHW module. Each carries a stable snake_case [code] that is used both in
- * the database and in the API contract (docs/burundi/api-contract.md). Unknown codes coming from
+ * the database and in the API contract (docs/api-contract.md). Unknown codes coming from
  * a newer server map to a safe UNKNOWN / conservative value instead of crashing.
  */
 interface CodedEnum {

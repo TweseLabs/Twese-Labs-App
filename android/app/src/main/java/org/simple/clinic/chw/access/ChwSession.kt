@@ -11,7 +11,7 @@ import javax.inject.Inject
  * Source of the programme role for the logged-in user.
  *
  * Server-blocked: the role must come from the server's user/session payload (see
- * docs/burundi/api-contract.md §user role). Until that exists, the stored value is empty and the
+ * docs/api-contract.md §user role). Until that exists, the stored value is empty and the
  * user is treated as [ChwRole.LEGACY_CLINIC_USER] (unchanged upstream behaviour).
  *
  * In debug builds only, a *demo* role may be set locally to exercise CHW screens with synthetic

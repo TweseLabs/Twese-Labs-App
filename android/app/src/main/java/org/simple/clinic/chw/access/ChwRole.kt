@@ -5,7 +5,7 @@ package org.simple.clinic.chw.access
  *
  * IMPORTANT: the role shown on the device is a *client-side hint* used to shape the UI and to
  * refuse actions early. It is NOT a security boundary. Every permission listed in
- * [ChwAccessPolicy] must also be enforced by the server (see docs/burundi/server-implementation.md).
+ * [ChwAccessPolicy] must also be enforced by the server (see docs/server-implementation.md).
  *
  * [LEGACY_CLINIC_USER] is the role assumed when the server has not (yet) sent a programme role.
  * It preserves upstream Simple behaviour for existing clinic users so that this fork does not

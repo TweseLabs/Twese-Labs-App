@@ -1,9 +1,8 @@
 # Implementation plan & status — Burundi CHW-first Simple
 
-Repository layout: this Android project is the root of `TweseLabs/Twese-Labs-App`. It was moved from
-`burundi-chw-android/` in `TweseLabs/Twese-Website` with its history: the first commit is the unmodified
-upstream Simple Android import, so the later commits are a reviewable diff. The Burundi server stays in
-`burundi-chw-server/` in TweseLabs/Twese-Website.
+Repository layout: everything is in `TweseLabs/Twese-Labs-App`: the Android app in `android/`, the
+Burundi server in `server/`, these docs in `docs/`. Each part keeps its history; the first commit of each
+is the unmodified upstream Simple import, so later commits show exactly what the Burundi work changed.
 
 ## Feature status (plain English)
 
@@ -33,7 +32,7 @@ but nothing leaves the phone; **Server-blocked**: needs the server changes in
 | Patient ↔ CHW assignment confirmation by server | **E2E** (server activates when CHW has an active area) | server repo |
 | CHW task auto-close when clinic completes a referral | Not done: the CHW's urgent-check task stays open until the CHW records a follow-up | — |
 | Local purge of out-of-scope data (never deletes unsynced) | Android method; trigger **server-blocked** | `ChwRepository.purgeOutsideScope` |
-| Kirundi | Structure + review sheet; translations **pending** (English fallback) | `values-rn-rBI/`, `docs/burundi/translations/` |
+| Kirundi | Structure + review sheet; translations **pending** (English fallback) | `values-rn-rBI/`, `docs/translations/` |
 | Supervisor aggregate dashboard / indicators | Definitions only; **server-blocked** | `data-model.md` §Indicators |
 | New app name / applicationId / icon | **Postponed** pending branding & Firebase decision (see below) | — |
 | SMS reminders | **Postponed** (needs opt-in policy; no health wording) | — |
@@ -57,7 +56,7 @@ Patients tab, open them, tap *Community health worker → Open → New community
 ```bash
 # JDK 17 (toolchain) and JDK 21 (runs Gradle) on PATH; Android SDK:
 sdkmanager --sdk_root=$ANDROID_HOME "platforms;android-37.0" "build-tools;37.0.0" "platform-tools"
-cd twese-labs-app
+cd twese-labs-app/android
 echo "sdk.dir=$ANDROID_HOME" > local.properties
 ./gradlew :app:assembleQaDebug -PmanifestEndpoint=https://<burundi-dev-manifest>/
 ./gradlew :app:testQaDebugUnitTest --tests "org.simple.clinic.chw.*"

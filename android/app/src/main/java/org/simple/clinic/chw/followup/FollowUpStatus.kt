@@ -20,7 +20,7 @@ enum class FollowUpStatus {
 }
 
 /**
- * Policy values (require programme approval, see docs/burundi/clinical-rules-to-approve.md).
+ * Policy values (require programme approval, see docs/clinical-rules-to-approve.md).
  */
 data class LostToFollowUpPolicy(
     /** Minimum consecutive failed contact attempts since the last successful contact. */

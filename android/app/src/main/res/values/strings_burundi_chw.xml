@@ -2,7 +2,7 @@
 <!--
   Burundi CHW module strings (English source).
   Kirundi (rn) translations must be produced and clinically reviewed externally; see
-  docs/burundi/translations/. Do not machine-translate medical wording. English is the fallback.
+  docs/translations/. Do not machine-translate medical wording. English is the fallback.
 -->
 <resources>
   <string name="chw_tab_title">Community</string>

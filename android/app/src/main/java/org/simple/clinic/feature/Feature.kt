@@ -42,7 +42,7 @@ enum class Feature(
   ChwWorkflows(true),
 
   /**
-   * CHW record sync with the Burundi server (burundi-chw-server/ in TweseLabs/Twese-Website, api v1). Set per build with
+   * CHW record sync with the Burundi server (server/ in this repository, api v1). Set per build with
    * the Gradle property `burundiChwServerSync` (default true for this fork). Local only.
    */
   BurundiChwServerSync(BuildConfig.BURUNDI_CHW_SERVER_SYNC),

@@ -1,5 +1,5 @@
 {
-  "_comment": "DRAFT - NOT CLINICALLY APPROVED. Placeholder values for software testing only. Replace with the protocol signed off by qualified Burundi clinicians (docs/burundi/clinical-rules-to-approve.md). Set approved=true and approved_by only after formal sign-off.",
+  "_comment": "DRAFT - NOT CLINICALLY APPROVED. Placeholder values for software testing only. Replace with the protocol signed off by qualified Burundi clinicians (docs/clinical-rules-to-approve.md). Set approved=true and approved_by only after formal sign-off.",
   "version": "draft-0.1-unapproved",
   "approved": false,
   "approved_by": null,

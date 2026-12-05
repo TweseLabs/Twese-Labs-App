@@ -28,13 +28,13 @@ real patient data is entered.
 ## Technical
 - [ ] Burundi server deployed from a fork of simple-server with the changes in `server-implementation.md`; integration tests passing.
 - [ ] Build with `-PmanifestEndpoint=<Burundi manifest>`; the repo default is a deliberately unresolvable `.invalid` host.
-- [ ] Replace upstream Firebase project files (`app/src/*/google-services.json`) or remove Firebase
+- [ ] Replace upstream Firebase project files (`android/app/src/*/google-services.json`) or remove Firebase
       (Analytics in `ReleaseClinicApp`, Remote Config). No third-party analytics may receive patient data without approval.
 - [ ] Replace/disable Sentry (`sentryDsn`), and verify crash reports carry no PHI.
 - [ ] New `applicationId`, app name, icon and signing key for the Burundi app (see `implementation-plan.md` §Branding) and review of Simple/Resolve to Save Lives trademarks; keep the MIT `LICENSE`.
 - [ ] Enable `Feature.BurundiChwServerSync` only after the server passes integration tests.
 - [ ] Server pushes `burundi_programme_role`; remove reliance on debug demo role.
-- [ ] Kirundi strings translated and clinically reviewed (`docs/burundi/translations/`).
+- [ ] Kirundi strings translated and clinically reviewed (`docs/translations/`).
 - [ ] Run instrumented tests on a device farm (Room migration 123→124, UI flows).
 - [ ] Pen-test / security review (device loss, PIN reset, token expiry, offline-access expiry, purge on reassignment).
 - [ ] DHIS2/EHR export: **off**; only aggregated, legally authorised indicators if/when agreed.

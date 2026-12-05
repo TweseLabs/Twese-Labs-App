@@ -31,7 +31,7 @@ import java.time.LocalDate
 import java.util.UUID
 
 /*
- * Wire format for the Burundi CHW API, version 1 (docs/burundi/api-contract.md).
+ * Wire format for the Burundi CHW API, version 1 (docs/api-contract.md).
  * Enums travel as stable snake_case codes. All ids are client-generated UUIDs so that retries are
  * idempotent (server upserts by id). `recorded_at`/`occurred_at` = when it happened on the device;
  * `created_at`/`updated_at` = record bookkeeping; the server keeps its own `received_at`.
