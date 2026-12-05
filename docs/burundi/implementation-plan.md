@@ -1,8 +1,9 @@
 # Implementation plan & status — Burundi CHW-first Simple
 
-Repository layout: this Android project lives in `burundi-chw-android/` of the
-`TweseLabs/Twese-Website` repository, branch `claude/epic-mendel-kip1o7`. Commit `15815a9` is the
-unmodified upstream import; all Burundi work is in later commits so the diff is reviewable.
+Repository layout: this Android project is the root of `TweseLabs/Twese-Labs-App`. It was moved from
+`burundi-chw-android/` in `TweseLabs/Twese-Website` with its history: the first commit is the unmodified
+upstream Simple Android import, so the later commits are a reviewable diff. The Burundi server stays in
+`burundi-chw-server/` in TweseLabs/Twese-Website.
 
 ## Feature status (plain English)
 
@@ -26,10 +27,10 @@ but nothing leaves the phone; **Server-blocked**: needs the server changes in
 | Distinct missed-clinic / missed-CHW / unreachable / declined / transferred / lost categories | Android (logic + tests); not yet shown in UI | `FollowUpStatusClassifier` |
 | CHW cannot edit medication orders | **E2E**: app refuses on `EditMedicinesScreen`; server rejects CHW prescription writes | `EditMedicinesScreen.kt`, `api/v3/prescription_drugs_controller.rb` |
 | CHW cannot answer diagnosis questions in registration flow | **Pending** (Android) — the upstream `NewMedicalHistoryScreen` still asks "diagnosed with hypertension?" during registration | next slice |
-| Referral sync CHW → server → clinician → CHW (received, accepted, completed with outcome; idempotent retries; server rejects CHW tampering) | **E2E**, proven by `ChwReferralServerSyncE2ETest` against a running local server | `chw/sync/`, `burundi-chw-server/` |
+| Referral sync CHW → server → clinician → CHW (received, accepted, completed with outcome; idempotent retries; server rejects CHW tampering) | **E2E**, proven by `ChwReferralServerSyncE2ETest` against a running local server | `chw/sync/`, server repo |
 | Clinician disposition logic on the phone | Android logic + tests (`ReferralDisposition`); **no clinician inbox screen yet** | `chw/referral/` |
-| Sync of screenings, tasks, contacts, assignments, areas | **E2E** (same server, same tests) | `chw/sync/`, `burundi-chw-server/` |
-| Patient ↔ CHW assignment confirmation by server | **E2E** (server activates when CHW has an active area) | `burundi-chw-server/` |
+| Sync of screenings, tasks, contacts, assignments, areas | **E2E** (same server, same tests) | `chw/sync/`, server repo |
+| Patient ↔ CHW assignment confirmation by server | **E2E** (server activates when CHW has an active area) | server repo |
 | CHW task auto-close when clinic completes a referral | Not done: the CHW's urgent-check task stays open until the CHW records a follow-up | — |
 | Local purge of out-of-scope data (never deletes unsynced) | Android method; trigger **server-blocked** | `ChwRepository.purgeOutsideScope` |
 | Kirundi | Structure + review sheet; translations **pending** (English fallback) | `values-rn-rBI/`, `docs/burundi/translations/` |
@@ -56,7 +57,7 @@ Patients tab, open them, tap *Community health worker → Open → New community
 ```bash
 # JDK 17 (toolchain) and JDK 21 (runs Gradle) on PATH; Android SDK:
 sdkmanager --sdk_root=$ANDROID_HOME "platforms;android-37.0" "build-tools;37.0.0" "platform-tools"
-cd burundi-chw-android
+cd twese-labs-app
 echo "sdk.dir=$ANDROID_HOME" > local.properties
 ./gradlew :app:assembleQaDebug -PmanifestEndpoint=https://<burundi-dev-manifest>/
 ./gradlew :app:testQaDebugUnitTest --tests "org.simple.clinic.chw.*"

@@ -9,7 +9,7 @@ import retrofit2.http.POST
 import retrofit2.http.Query
 
 /**
- * Implemented by the Burundi fork of simple-server in `burundi-chw-server/`
+ * Implemented by the Burundi fork of simple-server in `burundi-chw-server/` of TweseLabs/Twese-Website
  * (controllers under app/controllers/api/v4/burundi/). Contract: docs/burundi/api-contract.md.
  * The calls are only made when [org.simple.clinic.feature.Feature.BurundiChwServerSync] is enabled.
  */

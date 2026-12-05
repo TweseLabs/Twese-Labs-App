@@ -1,6 +1,6 @@
 # Server implementation (simple-server)
 
-**Status update (2026-12-04): implemented** in `../../burundi-chw-server/` — see its `BURUNDI.md`
+**Status update (2026-12-04): implemented** in `burundi-chw-server/` in TweseLabs/Twese-Website — see its `BURUNDI.md`
 for what was built, how it differs from this original request, how to run it, and what is still
 missing (admin UI, coordinator endpoints, medical-history diagnosis guard). The request below is kept
 as the design record.
