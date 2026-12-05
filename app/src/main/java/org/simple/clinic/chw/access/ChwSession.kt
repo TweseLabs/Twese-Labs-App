@@ -1,6 +1,7 @@
 package org.simple.clinic.chw.access
 
 import android.content.SharedPreferences
+import androidx.core.content.edit
 import org.simple.clinic.BuildConfig
 import org.simple.clinic.storage.SharedPreferencesMode
 import org.simple.clinic.storage.SharedPreferencesMode.Mode.Encrypted
@@ -41,17 +42,17 @@ class ChwSession @Inject constructor(
   /** Debug builds only. Returns false (and does nothing) on release builds. */
   fun setDemoRole(role: ChwRole?): Boolean {
     if (!isDemoRoleAllowed) return false
-    sharedPreferences.edit().apply {
+    sharedPreferences.edit {
       if (role == null) remove(KEY_DEMO_ROLE) else putString(KEY_DEMO_ROLE, role.code)
-    }.apply()
+    }
     return true
   }
 
-  /** To be called by user refresh once the server sends the role (server-blocked). */
+  /** Stores the role the server sent (GET v4/burundi/me, called from ChwSync.pull). */
   fun setServerRole(roleCode: String?) {
-    sharedPreferences.edit().apply {
+    sharedPreferences.edit {
       if (roleCode == null) remove(KEY_SERVER_ROLE) else putString(KEY_SERVER_ROLE, roleCode)
-    }.apply()
+    }
   }
 
   val isDemoRoleAllowed: Boolean

@@ -1,6 +1,7 @@
 package org.simple.clinic.chw.sync
 
 import android.content.SharedPreferences
+import androidx.core.content.edit
 import org.simple.clinic.AppDatabase
 import org.simple.clinic.chw.access.ChwSession
 import org.simple.clinic.patient.SyncStatus
@@ -45,7 +46,7 @@ class ChwSync @Inject constructor(
   private fun <T> Call<T>.body(): T = execute().read()!!
 
   private fun token(key: String): () -> String? = { sharedPreferences.getString(key, null) }
-  private fun saveToken(key: String): (String) -> Unit = { sharedPreferences.edit().putString(key, it).apply() }
+  private fun saveToken(key: String): (String) -> Unit = { sharedPreferences.edit { putString(key, it) } }
 
   private fun channels(): List<ChwChannel<*, *>> {
     val areaDao = database.communityAreaDao()
